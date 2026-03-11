@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — A.Mujaddid Bilhaq · Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">A.Mujaddid Bilhaq</a>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+
+  <div class="hero-left">
+
+    <!-- FOTO PROFIL — ganti src="foto.jpg" dengan path foto kamu -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="profile.png" alt="A.Mujaddid Bilhaq" />
+      </div>
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo-badge">👩‍💻</div>
+    </div>
+
+    <div class="hero-tag"><span class="dot-pulse"></span>Open to Opportunities</div>
+    <h1 class="hero-title">
+      Halo, saya<br>
+      <em>A.Mujaddid Bilhaq.</em><br>
+      Junior Data Analyst.
+    </h1>
+    <p class="hero-sub">
+      Mengubah data mentah menjadi cerita yang bermakna melalui SQL, Python, dan Visualisasi — sehingga keputusan bisnis menjadi lebih tajam dan terarah.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+      <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hc-header">
+        <span class="hc-title">Monthly Sales Trend</span>
+        <span class="hc-badge">+18.4%</span>
+      </div>
+      <div class="mini-bars" id="miniChart"></div>
+      <div class="hc-stats">
+        <div class="hstat">
+          <div class="hstat-v">12+</div>
+          <div class="hstat-l">Datasets</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-v">8</div>
+          <div class="hstat-l">Projects</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-v">95%</div>
+          <div class="hstat-l">Accuracy</div>
+        </div>
+      </div>
+    </div>
+    <div class="pill pill-1">📊 Python · SQL</div>
+    <div class="pill pill-2">🏆 Top Performer</div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <span class="sec-label">Keahlian</span>
+    <h2 class="sec-title">Tools & Teknologi</h2>
+    <div class="divider"></div>
+    <p class="sec-desc">Rangkaian tools yang saya kuasai untuk mengekstrak, menganalisis, dan memvisualisasikan data secara efektif.</p>
+  </div>
+  <div class="skills-grid reveal">
+    <div class="sk-card">
+      <div class="sk-icon">🐍</div>
+      <div class="sk-name">Python Analytics</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span>
+        <span class="sk-tag">Matplotlib</span><span class="sk-tag">Seaborn</span>
+      </div>
+    </div>
+    <div class="sk-card">
+      <div class="sk-icon">🗄️</div>
+      <div class="sk-name">Database & SQL</div>
+      <div class="sk-tags">
+        <span class="sk-tag">PostgreSQL</span><span class="sk-tag">MySQL</span>
+        <span class="sk-tag">BigQuery</span>
+      </div>
+    </div>
+    <div class="sk-card">
+      <div class="sk-icon">📊</div>
+      <div class="sk-name">BI & Visualisasi</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Tableau</span><span class="sk-tag">Power BI</span>
+        <span class="sk-tag">Looker</span>
+      </div>
+    </div>
+    <div class="sk-card">
+      <div class="sk-icon">📋</div>
+      <div class="sk-name">Spreadsheet</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Excel</span><span class="sk-tag">Google Sheets</span>
+        <span class="sk-tag">Pivot Tables</span>
+      </div>
+    </div>
+    <div class="sk-card">
+      <div class="sk-icon">🤖</div>
+      <div class="sk-name">Machine Learning</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Scikit-learn</span><span class="sk-tag">Regression</span>
+        <span class="sk-tag">Clustering</span>
+      </div>
+    </div>
+    <div class="sk-card">
+      <div class="sk-icon">☁️</div>
+      <div class="sk-name">Cloud & Tools</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Google Cloud</span><span class="sk-tag">Git</span>
+        <span class="sk-tag">Jupyter</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="proj-header reveal">
+    <div>
+      <span class="sec-label">Portofolio</span>
+      <h2 class="sec-title">Proyek Pilihan</h2>
+      <div class="divider"></div>
+    </div>
+    <p class="sec-desc">Setiap proyek merepresentasikan pendekatan berbasis data untuk memecahkan masalah nyata.</p>
+  </div>
+  <div class="proj-grid">
+
+    <div class="proj-card reveal">
+      <div class="proj-visual pv1">
+        <svg viewBox="0 0 280 130" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="10,105 50,75 90,85 130,48 170,58 210,28 250,38 270,14"
+            fill="none" stroke="#3DDC97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="10,105 50,75 90,85 130,48 170,58 210,28 250,38 270,14 270,130 10,130"
+            fill="rgba(61,220,151,0.12)" stroke="none"/>
+          <circle cx="270" cy="14" r="5" fill="#3DDC97"/>
+          <circle cx="210" cy="28" r="4" fill="#3DDC97" opacity="0.6"/>
+          <circle cx="130" cy="48" r="4" fill="#3DDC97" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-cat">Analisis Deskriptif</div>
+        <h3 class="proj-title">Analisis Penjualan E-Commerce Nasional</h3>
+        <p class="proj-desc">Menganalisis 500K+ transaksi untuk mengidentifikasi pola pembelian dan segmen pelanggan paling profitable.</p>
+        <div class="proj-result">Meningkatkan revenue sebesar 12% QoQ</div>
+        <div class="proj-tags">
+          <span class="proj-tag">#Python</span><span class="proj-tag">#SQL</span>
+          <span class="proj-tag">#Pandas</span><span class="proj-tag">#Tableau</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:.1s">
+      <div class="proj-visual pv2">
+        <svg viewBox="0 0 280 130" xmlns="http://www.w3.org/2000/svg">
+          <rect x="18" y="18" width="36" height="112" rx="4" fill="#F78166" opacity="0.3"/>
+          <rect x="64" y="45" width="36" height="85" rx="4" fill="#F78166" opacity="0.5"/>
+          <rect x="110" y="32" width="36" height="98" rx="4" fill="#F78166" opacity="0.65"/>
+          <rect x="156" y="12" width="36" height="118" rx="4" fill="#F78166"/>
+          <rect x="202" y="38" width="36" height="92" rx="4" fill="#F78166" opacity="0.55"/>
+          <text x="174" y="9" font-size="10" fill="#F78166" font-weight="bold" font-family="sans-serif">↑ Peak</text>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-cat">Dashboard Interaktif</div>
+        <h3 class="proj-title">Dashboard Pemantauan Kesehatan Masyarakat</h3>
+        <p class="proj-desc">Membangun dashboard real-time untuk memvisualisasikan distribusi kasus dan tren kesehatan per wilayah.</p>
+        <div class="proj-result">Mempercepat pengambilan keputusan 3x lebih cepat</div>
+        <div class="proj-tags">
+          <span class="proj-tag">#Tableau</span><span class="proj-tag">#Power BI</span>
+          <span class="proj-tag">#SQL</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:.2s">
+      <div class="proj-visual pv3">
+        <svg viewBox="0 0 280 130" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="75" cy="65" r="38" fill="none" stroke="#58A6FF" stroke-width="2" opacity="0.25"/>
+          <circle cx="135" cy="48" r="32" fill="none" stroke="#58A6FF" stroke-width="2" opacity="0.45"/>
+          <circle cx="195" cy="80" r="26" fill="none" stroke="#58A6FF" stroke-width="2" opacity="0.35"/>
+          <circle cx="75" cy="65" r="9" fill="#58A6FF" opacity="0.65"/>
+          <circle cx="135" cy="48" r="13" fill="#58A6FF" opacity="0.85"/>
+          <circle cx="195" cy="80" r="7" fill="#58A6FF" opacity="0.55"/>
+          <circle cx="55" cy="95" r="4" fill="#58A6FF" opacity="0.35"/>
+          <circle cx="230" cy="42" r="5" fill="#58A6FF" opacity="0.45"/>
+          <circle cx="165" cy="108" r="6" fill="#58A6FF" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-cat">EDA & Prediksi</div>
+        <h3 class="proj-title">Prediksi Harga Properti dengan Machine Learning</h3>
+        <p class="proj-desc">EDA mendalam dan model regresi untuk memprediksi harga properti berdasarkan 25+ fitur lokasi dan fasilitas.</p>
+        <div class="proj-result">Akurasi prediksi mencapai 91.3%</div>
+        <div class="proj-tags">
+          <span class="proj-tag">#Python</span><span class="proj-tag">#Scikit-learn</span>
+          <span class="proj-tag">#Seaborn</span><span class="proj-tag">#EDA</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="reveal">
+    <span class="sec-label">Tentang Saya</span>
+    <h2 class="sec-title">Siapa A.Mujaddid Bilhaq?</h2>
+    <div class="divider"></div>
+    <p class="sec-desc">Seorang data enthusiast yang percaya bahwa setiap angka menyimpan cerita penting.</p>
+  </div>
+  <div class="about-grid">
+    <div class="reveal">
+      <p class="about-body">
+        Saya memulai perjalanan di dunia data karena keyakinan bahwa keputusan terbaik lahir dari pemahaman mendalam terhadap data — bukan intuisi semata. Dengan latar belakang Statistika dan pengalaman lintas industri, saya siap membawa perspektif analitis yang segar dan berdampak.
+      </p>
+      <div class="about-stats">
+        <div class="astat"><div class="astat-num">1+</div><div class="astat-lbl">Proyek Selesai</div></div>
+        <div class="astat"><div class="astat-num">3 bulan</div><div class="astat-lbl">Pengalaman</div></div>
+        <div class="astat"><div class="astat-num">50K+</div><div class="astat-lbl">Baris Data Diproses</div></div>
+        
+      </div>
+    </div>
+    <div class="exp-list reveal" style="transition-delay:.15s">
+      <div class="exp-item">
+        <div class="exp-yr">2026</div>
+        <div>
+         
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-yr">2025</div>
+        <div>
+         
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-yr">2024</div>
+        <div>
+        
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-yr">2023</div>
+        <div>
+          <div class="exp-role">Universitas Trunojoyo Madura</div>
+          <div class="exp-co">DQLab · Certified Graduate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-box reveal">
+    <span class="sec-label">Kontak</span>
+    <h2 class="sec-title">Mari Berkolaborasi</h2>
+    <p>Tertarik bekerja sama atau punya proyek menarik? Jangan ragu untuk menghubungi saya.</p>
+    <div class="c-links">
+      <a href="mailto:aria.dewi@email.com" class="c-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+      <a href="https://www.linkedin.com/in/a-mujaddid-bilhaq-646a05276/" target="_blank" rel="noopener" class="c-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/jungsodaDA" target="_blank" rel="noopener" class="c-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <span>A.Mujaddid Bilhaq</span> · Data Analyst · Dibuat dengan ❤️ dan banyak data</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
